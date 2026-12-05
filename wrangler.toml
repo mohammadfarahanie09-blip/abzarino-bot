@@ -1,0 +1,12 @@
+name = "abzarino-fara"
+main = "src/index.js"
+compatibility_date = "2026-12-05"
+
+[vars]
+BOT_USERNAME = "YOUR_BOT_USERNAME"
+CHANNEL_USERNAME = "@Studio_Fara"
+CHANNEL_URL = "https://t.me/Studio_Fara"
+
+[[kv_namespaces]]
+binding = "BOT_DATA"
+id = "PASTE_YOUR_KV_NAMESPACE_ID_HERE"
